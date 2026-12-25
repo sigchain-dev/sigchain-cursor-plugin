@@ -1,0 +1,18 @@
+{
+  "name": "sigchain",
+  "owner": {
+    "name": "SIGCHAIN",
+    "email": "sigchain@agentmail.to"
+  },
+  "metadata": {
+    "description": "SIGCHAIN plugin for Cursor: free, read-only live status and outage history for agents.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "sigchain",
+      "source": "./",
+      "description": "Free, read-only live status and outage history for 200+ platforms."
+    }
+  ]
+}
