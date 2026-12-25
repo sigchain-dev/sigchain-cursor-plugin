@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "sigchain": {
+      "url": "https://sigchain.dev/mcp/directory"
+    }
+  }
+}

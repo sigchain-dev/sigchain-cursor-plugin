@@ -1,0 +1,21 @@
+{
+  "name": "sigchain",
+  "displayName": "SIGCHAIN",
+  "version": "1.0.0",
+  "description": "Free, read-only live status and outage history for 200+ platforms, so Cursor agents can check a service before retrying a failing call.",
+  "author": {
+    "name": "SIGCHAIN",
+    "email": "sigchain@agentmail.to"
+  },
+  "homepage": "https://sigchain.dev/docs",
+  "license": "MIT",
+  "keywords": [
+    "sigchain",
+    "status",
+    "outages",
+    "reliability",
+    "mcp",
+    "monitoring"
+  ],
+  "logo": "assets/logo.svg"
+}
