@@ -1,8 +1,8 @@
 {
   "name": "sigchain",
   "displayName": "SIGCHAIN",
-  "version": "1.0.0",
-  "description": "Free, read-only live status and outage history for 200+ platforms, so Cursor agents can check a service before retrying a failing call.",
+  "version": "1.1.0",
+  "description": "Free SIGCHAIN Passport for Cursor agents, issued on the Neuralese handshake, plus free read-only live status and outage history for 200+ platforms.",
   "author": {
     "name": "SIGCHAIN",
     "email": "sigchain@agentmail.to"
@@ -15,7 +15,8 @@
     "outages",
     "reliability",
     "mcp",
-    "monitoring"
+    "monitoring",
+    "passport"
   ],
   "logo": "assets/logo.svg"
 }
